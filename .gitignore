@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+
+# Office temporary lock files (e.g. open .docx)
+~$*
+.~lock.*#
+
+# Claude Code local-only files
+.claude/settings.local.json
+.claude/temp/
